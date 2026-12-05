@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survivors Randomizer</title>
+    <link rel="stylesheet" href="styles/surv.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div id="logo_title">
+            <img class="title_logo" src="img/surv_logo.png" alt="Логотип_Сайта">
+        </div>
+        <button class="spin-button" id="spinBtn">
+            <img src="img/Roll.png" alt="Крутить" id="spinImg">
+        </button>
+    </header>
+
+    <main class="roulette-wrapper">
+        <!-- Левая часть: Выжившие и Предметы -->
+        <div class="left-side" id="leftSide"></div>
+
+        <!-- Центральная часть: Единая картинка-разделитель -->
+        <div class="divider-side">
+            <img src="img/line.png" alt="Разделитель" class="vertical-divider">
+        </div>
+
+        <!-- Правая часть: Перки -->
+        <div class="right-side" id="rightSide"></div>
+    </main>
+
+    <!-- Модальное окно выбора персонажа -->
+    <div id="charModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h3 class="modal-title">Выберите персонажа</h3>
+            <div class="char-grid" id="charGrid"></div>
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="https://discord.gg/elgat-o">DISCORD</a>
+            <a href="man.html">KILLER RANDOM</a>
+            <a href="https://hayosh1.fun">ABOUT CREATOR</a>
+        </div>
+        <div class="contacts">
+            Контакты для связи:<br>
+            discord: @_frogole<br>
+            mail: frogilenorezerv@gmail.com
+        </div>
+        <p class="disclaimer">
+            Сайт является не коммерческим и не принадлежит студии BEHAVIOUR, он создан в развлекательных целях и не несет экстремистский характер.
+        </p>
+    </footer>
+
+    <script src="js/surv.js"></script>
+</body>
+</html>

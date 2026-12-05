@@ -1,0 +1,126 @@
+@font-face {
+    font-family: Miracode;
+    src: url(med/Miracode.ttf);
+}
+
+body {
+    background-image: url('med/bg.gif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Miracode, sans-serif;
+    font-size: 24px;
+    margin: 0;
+    background-color: #000000;
+    text-align: center; /* Центрируем весь контент на странице */
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    /* --- ДОБАВЛЕННЫЕ СВОЙСТВА --- */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Делает минимальную высоту body равной 100% высоты окна браузера */
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+/* Делаем картинки адаптивными */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+#logo_title {
+    margin-top: 100px;
+    margin-bottom: 50px;
+    padding: 0 20px; /* Чтобы логотип не прилипал к краям на узких экранах */
+}
+
+h1 {
+    color: #ffffff;
+    margin: 60px 20px;
+    font-size: 24px;
+    font-weight: normal;
+}
+
+/* --- НОВЫЙ СТИЛЬ ДЛЯ КНОПОК ВМЕСТО ТАБЛИЦЫ --- */
+.buttons-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px; /* Расстояние между кнопками на ПК */
+    flex-wrap: wrap; /* Позволяет кнопкам переноситься на новую строку при нехватке места */
+    padding: 0 20px;
+}
+
+.buttons-container img {
+    transition: transform 0.3s ease;
+}
+
+.buttons-container a:hover img {
+    transform: scale(1.1);
+}
+
+/* Футер (по левому краю) */
+.footer {
+    background-color: #000000;
+    padding: 15px 40px;
+    margin-top: auto;
+    font-size: 13px;
+    text-align: left;
+}
+
+.footer-links {
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.contacts {
+    margin-bottom: 15px;
+    line-height: 1.4;
+    color: #aaaaaa;
+}
+
+.disclaimer {
+    font-size: 11px;
+    color: #666666;
+    max-width: 800px;
+    margin: 0;
+}
+
+/* =======================================================
+   АДАПТАЦИЯ ПОД МОБИЛЬНЫЕ УСТРОЙСТВА (Телефоны)
+   Все, что внутри @media, работает только на малых экранах
+   ======================================================= */
+@media (max-width: 768px) {
+    #logo_title {
+        margin-top: 40px;
+        margin-bottom: 20px;
+    }
+
+    h1 {
+        margin: 40px 20px;
+        font-size: 18px; /* Уменьшаем шрифт заголовков */
+    }
+
+    .buttons-container {
+        flex-direction: column; /* Выстраиваем кнопки вертикально */
+        gap: 40px; /* Уменьшаем расстояние между кнопками */
+    }
+
+    .site-footer {
+        padding: 20px 20px;
+        gap: 20px; /* Уменьшаем отступы в подвале */
+    }
+}

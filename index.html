@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=0.9">
+    <title>Dbd Roullete</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div id="logo_title">
+        <img class="title_logo" src="img/Title_Logo.png" alt="Логотип">
+    </div>
+    <h1>Рандомайзер для игр со случайными убийцами перками и предметами с дополнениями</h1>
+    <div id="buttons" class="buttons-container">
+        <a href="surv.html"><img src="img/survroll.png" alt="Survivor"></a>
+        <a href="man.html"><img src="img/killroll.png" alt="Killer"></a>
+    </div>
+    <h1>Выберите роль</h1>
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="https://discord.gg/elgat-o">DISCORD</a>
+            <a href="surv.html">SURVIVOR RANDOM</a>
+            <a href="https://hayosh1.fun">ABOUT CREATOR</a>
+        </div>
+        <div class="contacts">
+            Контакты для связи:<br>
+            discord: @_frogole<br>
+            mail: frogilenorezerv@gmail.com
+        </div>
+        <p class="disclaimer">
+            Сайт является не коммерческим и не принадлежит студии BEHAVIOUR, он создан в развлекательных целях и не несет экстремистский характер.
+        </p>
+    </footer>
+    <script>
+        // --- ЗАЩИТА ОТ КОПИРОВАНИЯ И ВЫДЕЛЕНИЯ ---
+document.addEventListener('contextmenu', (event) => {
+    event.preventDefault();
+});
+
+document.addEventListener('dragstart', (event) => {
+    event.preventDefault();
+});
+
+document.addEventListener('keydown', (event) => {
+    if (
+        (event.ctrlKey || event.metaKey) && 
+        ['c', 'a', 'u', 's'].includes(event.key.toLowerCase())
+    ) {
+        event.preventDefault();
+    }
+});
+    </script>
+</body>
+</html>
